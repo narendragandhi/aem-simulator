@@ -1,0 +1,5 @@
+{
+  "name": "AEM Simulator",
+  "description": "A comprehensive simulator for designing and analyzing Adobe Experience Manager architectures, including various flavors (6.5, Cloud Service) and add-ons (Sites, Assets, Edge Delivery), powered by Gemini AI.",
+  "requestFramePermissions": []
+}
